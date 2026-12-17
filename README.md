@@ -1,93 +1,47 @@
-<h1 align="left">Hey 👋 I'm Vivek</h1>
+# Vivek D K
 
-###
+Full-stack developer from Bengaluru. I build web apps with React, Node.js and MongoDB, and add AI where it helps.
 
-<p align="left">🚀 Full Stack Developer who builds real-world, production-ready apps  <br>⚡ Focused on performance, automation & scalable backend systems  <br>📍 India<br><br> I don’t just write code - I build systems that solve problems.</p>
+I am looking for full-stack roles in Bengaluru or remote.
 
-###
+[LinkedIn](https://www.linkedin.com/in/vivekdk1310/) | [Portfolio](https://vivekdk-portfolio.vercel.app/) | [Email](mailto:vivek.dkrishnamurthy@gmail.com)
 
-<h2 align="left">About me</h2>
+## Projects
 
-###
+### Agents & Task Management System
 
-<p align="left">✨ Building full stack applications with real users in mind  <br>🧠 Currently leveling up in system design & backend scalability  <br>🎯 Goal: Become a top-tier product engineer  <br>🎲 Fun fact: I break things fast - and fix them faster</p>
+An admin uploads a spreadsheet of contacts, and the app shares them equally among agents. When an agent joins or leaves, the tasks are shared again. I built it during my internship at SmartEd and rebuilt it in 2026.
 
-###
+**Built with:** React, TypeScript, Node.js, Express, MongoDB
 
-<h2 align="left">What I'm Working On</h2>
+[Live site](https://agents-and-task-management-v1.vercel.app/) | [Code](https://github.com/Vivek-DK/AgentsAndTaskManagement-v1)
 
-###
+### Angelic
 
-<p align="left">🔥 AI-powered content tools & automation systems  <br>⚙️ Improving backend performance & API design  <br>🧪 Experimenting with scraping + data pipelines (ethically)</p>
+Upload a photo and get colours and styles that suit your skin tone and face shape. A separate Python service analyses the image, and photos go straight to AWS S3 through signed URLs.
 
-###
+**Built with:** React, Node.js, FastAPI, scikit-learn, MediaPipe, MongoDB, AWS S3
 
-<h2 align="left">TECH STACK</h2>
+[Live site](https://angelic-viv.vercel.app/) | [Code](https://github.com/Vivek-DK/angelic)
 
-<div align="left">
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="30" />
-  <img width="12" />
+### AI Article Scraper & Rewriter
 
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="30" />
-  <img width="12" />
+Reads the top-ranking pages for a topic, then uses a language model to write a better version of your article. If a model fails, it retries and then switches to another one.
 
-  <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="30" />
-</div>
+**Built with:** React, Node.js, Express, MongoDB, Cheerio, OpenRouter
 
-<br/>
+[Live site](https://ai-article-scraper-rewriter.vercel.app/) | [Code](https://github.com/Vivek-DK/AI-Article-Scraper-Rewriter)
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="30" />
-  <img width="12" />
+## Skills
 
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge" height="30" />
-</div>
+| Area | Tools |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python |
+| Frontend | React, Tailwind CSS |
+| Backend | Node.js, Express, FastAPI, Socket.IO |
+| Data and cloud | MongoDB, PostgreSQL, AWS S3 |
+| AI | scikit-learn, MediaPipe, language model APIs |
 
-<br/>
+## Education
 
-<div align="left">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="30" />
-</div>
-
-<br/>
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="30" />
-  <img width="12" />
-
-  <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white&style=for-the-badge" height="30" />
-</div>
-
-###
-
-<h2 align="left">PROJECTS</h2>
-
-###
-
-<h3 align="left">🚀 Featured Projects</h3>
-
-###
-
-<h4 align="left">🔥 AI Content Rewriter</h4>
-
-###
-
-<p align="left">- Built a full-stack app that rewrites articles using AI  <br>- Handles scraping, processing, and clean output  <br>- Focused on performance + clean UI  <br><br>🔗 Live: https://ai-article-scraper-rewriter.vercel.app/</p>
-
-###
-
-<h4 align="left">👗 Angelic — AI Fashion Recommendation</h4>
-
-###
-
-<p align="left">- Recommends outfits based on face & skin tone  <br>- Integrated e-commerce links  <br>- Built with MERN + Python  <br><br>🔗 Live: https://angelic-viv.vercel.app</p>
-
-###
-
-<h2 align="left">📫 Connect With Me</h2>
-
-###
-
-<p align="left">- 💼 LinkedIn: https://www.linkedin.com/in/vivekdk1310  <br>- 📧 Email: vivek.dkrishnamurthy@gmail.com <br>- 🌐 Portfolio: https://vivekdk-portfolio.vercel.app/</p>
-
-###
+B.E. in Information Science, Sai Vidya Institute of Technology, 2022 to 2026
