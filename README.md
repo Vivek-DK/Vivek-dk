@@ -25,7 +25,7 @@ Upload a photo and get colours and styles that suit your skin tone and face shap
 
 **Built with:** React, Node.js, FastAPI, scikit-learn, MediaPipe, MongoDB, AWS S3
 
-[Live site](https://angelic-viv.vercel.app/) | [Code](https://github.com/Vivek-DK/angelic)
+[Live site](https://angelic-viv.vercel.app/) | [Code](https://github.com/Vivek-DK/angelic-ai-stylist)
 
 ### AI Article Scraper & Rewriter
 
