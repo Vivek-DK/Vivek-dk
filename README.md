@@ -1,4 +1,7 @@
-# Vivek D K
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.svg">
+  <img src="banner.svg" width="100%" alt="Vivek D K, full-stack developer, Bengaluru. A 3D model of my face turns slowly from side to side.">
+</picture>
 
 Full-stack developer from Bengaluru. I build web apps with React, Node.js and MongoDB, and add AI where it helps.
 
