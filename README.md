@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.svg">
-  <img src="banner.svg" width="100%" alt="Vivek D K, full-stack developer, Bengaluru. A 3D model of my face turns slowly from side to side.">
+  <img src="banner.svg" width="100%" alt="I build full-stack web apps that put AI to work. A 3D Rubik's cube turns and solves itself.">
 </picture>
 
 Full-stack developer from Bengaluru. I build web apps with React, Node.js and MongoDB, and add AI where it helps.
